@@ -6,6 +6,7 @@ export default {
     orders: 'Orders',
     finance: 'Finance',
     demandForecast: 'Demand Forecast',
+    restocking: 'Restocking',
     companyName: 'Catalyst Components',
     subtitle: 'Inventory Management System'
   },
@@ -106,6 +107,20 @@ export default {
     title: 'Orders',
     description: 'View and manage customer orders',
     allOrders: 'All Orders',
+    submittedOrders: {
+      title: 'Submitted Orders',
+      empty: 'No restock orders have been submitted yet.',
+      loadFailed: 'Failed to load submitted orders.',
+      orderNumber: 'Order Number',
+      submitted: 'Submitted',
+      items: 'Items',
+      totalCost: 'Total Cost',
+      leadTime: 'Lead Time',
+      leadTimeDays: '{days} days',
+      expectedDelivery: 'Expected Delivery',
+      status: 'Status',
+      statusSubmitted: 'Submitted'
+    },
     totalOrders: 'Total Orders',
     totalRevenue: 'Total Revenue',
     avgOrderValue: 'Avg Order Value',
@@ -199,6 +214,40 @@ export default {
   },
 
   // Statuses
+  restocking: {
+    title: 'Restocking',
+    description: 'Plan restock purchases from demand forecasts within a budget',
+    budget: 'Budget',
+    budgetMax: 'Max: {amount}',
+    budgetInput: 'Budget amount',
+    selectedTotal: 'Selected Total',
+    remainingBudget: 'Remaining Budget',
+    selectedCount: 'Selected Items',
+    overBudget: 'The selected items exceed the budget by {amount}. Reduce quantities or deselect items.',
+    recommended: 'Recommended Items',
+    noCandidates: 'No items have forecasted demand above current demand.',
+    noneFit: 'The budget is too low to fund any items.',
+    invalidQuantity: 'Selected quantities must be whole numbers greater than zero. Fix or deselect the highlighted rows to place the order.',
+    placeOrder: 'Place Order',
+    placing: 'Placing order...',
+    loadFailed: 'Failed to load demand forecasts: ',
+    orderFailed: 'Failed to place order.',
+    confirmationTitle: 'Order submitted',
+    confirmationText: 'Order {orderNumber} was submitted. Expected delivery: {date}.',
+    viewOrders: 'View submitted orders',
+    table: {
+      select: 'Select',
+      sku: 'SKU',
+      itemName: 'Item Name',
+      trend: 'Trend',
+      gap: 'Demand Gap',
+      unitCost: 'Unit Cost',
+      leadTime: 'Lead Time (days)',
+      quantity: 'Quantity',
+      lineTotal: 'Line Total'
+    }
+  },
+
   status: {
     delivered: 'Delivered',
     shipped: 'Shipped',

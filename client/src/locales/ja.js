@@ -6,6 +6,7 @@ export default {
     orders: '注文',
     finance: '財務',
     demandForecast: '需要予測',
+    restocking: '補充発注',
     companyName: '触媒コンポーネンツ',
     subtitle: '在庫管理システム'
   },
@@ -106,6 +107,20 @@ export default {
     title: '注文',
     description: '顧客注文の表示と管理',
     allOrders: 'すべての注文',
+    submittedOrders: {
+      title: '発注済み注文',
+      empty: '発注済みの補充注文はまだありません。',
+      loadFailed: '発注済み注文の読み込みに失敗しました。',
+      orderNumber: '注文番号',
+      submitted: '発注日',
+      items: '品目',
+      totalCost: '合計コスト',
+      leadTime: 'リードタイム',
+      leadTimeDays: '{days}日',
+      expectedDelivery: '納品予定日',
+      status: 'ステータス',
+      statusSubmitted: '発注済み'
+    },
     totalOrders: '総注文数',
     totalRevenue: '総収益',
     avgOrderValue: '平均注文額',
@@ -199,6 +214,40 @@ export default {
   },
 
   // Statuses
+  restocking: {
+    title: '補充発注',
+    description: '需要予測に基づき、予算内で補充購入を計画します',
+    budget: '予算',
+    budgetMax: '上限: {amount}',
+    budgetInput: '予算額',
+    selectedTotal: '選択合計',
+    remainingBudget: '残り予算',
+    selectedCount: '選択品目数',
+    overBudget: '選択した品目が予算を{amount}超過しています。数量を減らすか、品目の選択を解除してください。',
+    recommended: '推奨品目',
+    noCandidates: '予測需要が現在の需要を上回る品目はありません。',
+    noneFit: '予算が不足しているため、対象品目がありません。',
+    invalidQuantity: '選択した数量は1以上の整数にしてください。強調表示された行を修正するか、選択を解除してください。',
+    placeOrder: '発注する',
+    placing: '発注中...',
+    loadFailed: '需要予測の読み込みに失敗しました: ',
+    orderFailed: '発注に失敗しました。',
+    confirmationTitle: '発注が完了しました',
+    confirmationText: '注文 {orderNumber} を発注しました。納品予定日: {date}',
+    viewOrders: '発注済み注文を表示',
+    table: {
+      select: '選択',
+      sku: 'SKU',
+      itemName: '品名',
+      trend: 'トレンド',
+      gap: '需要差',
+      unitCost: '単価',
+      leadTime: 'リードタイム(日)',
+      quantity: '数量',
+      lineTotal: '小計'
+    }
+  },
+
   status: {
     delivered: '配達済み',
     shipped: '出荷済み',
